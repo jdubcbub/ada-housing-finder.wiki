@@ -109,9 +109,13 @@ Differentiator: Centralized, modern, accessible, ADA-first focus.
 
 8. Risks & Assumptions
 
+8. Risks & Assumptions
+
 Risks:
 
 Difficulty verifying ADA compliance (risk of misrepresentation).
+
+Incorrect or misleading listing information (landlords marking units as accessible when they are not).
 
 Slow adoption by landlords.
 
